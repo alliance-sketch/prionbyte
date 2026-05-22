@@ -20,10 +20,10 @@ export const Route = createFileRoute("/about")({
 });
 
 const timeline = [
-  { year: "2022", title: "Founded in Austin", body: "Three engineers from AWS, three designers from local studios — one shared frustration with static 3D mockups." },
-  { year: "2023", title: "Prion-Map engine v1", body: "Our spatial inference pipeline lands on EC2 GPU instances. First private beta with Austin interior firms." },
-  { year: "2024", title: "Public launch", body: "Virtual Home Decor Planner ships to consumers. 12,000 rooms rendered in the first month." },
-  { year: "2025", title: "AWS Marketplace partner", body: "Prionbyte joins the AWS Partner Network as a Spatial Computing ISV." },
+  { year: "2025", title: "Founded in Austin", body: "Three engineers from AWS, three designers from local studios — one shared frustration with static 3D mockups." },
+  { year: "2025", title: "Prion-Map engine v1", body: "Our spatial inference pipeline lands on EC2 GPU instances. First private beta with Austin interior firms." },
+  { year: "2026", title: "Public launch", body: "Virtual Home Decor Planner ships to consumers. 12,000 rooms rendered in the first month." },
+  { year: "2026", title: "AWS Marketplace partner", body: "Prionbyte joins the AWS Partner Network as a Spatial Computing ISV." },
   { year: "2026", title: "Design-collab dashboard", body: "Multi-user real-time co-design lands, backed by AWS AppSync." },
 ];
 
@@ -70,7 +70,7 @@ function AboutPage() {
         <div className="flex items-end justify-between mb-12 flex-wrap gap-4">
           <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight">Milestones</h2>
           <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-            2022 — Present
+            2025 — Present
           </span>
         </div>
         <ol className="relative border-l border-border ml-3">
